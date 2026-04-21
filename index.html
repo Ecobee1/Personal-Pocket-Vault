@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JS Pocket Vault</title>
+  <!-- Google Fonts for modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background elements for vibe -->
+  <div class="bg-shape shape-1"></div>
+  <div class="bg-shape shape-2"></div>
+
+  <div class="main-layout slide-up-fade">
+
+    <!-- Left Column -->
+    <div class="left-col">
+      <h1 class="glitch-title" data-text="My Pocket Vault">My Pocket Vault</h1>
+
+      <div class="cards-wrapper">
+        <!-- Task Card -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>✨ Daily Inspiration</h3>
+          </div>
+          <div class="card-body">
+            <p id="api-text">Press the button to boost your mood...</p>
+            <button id="fetch-btn" class="btn primary-btn">
+              <span class="btn-text">Generate Motivation</span>
+              <div class="btn-glow"></div>
+            </button>
+          </div>
+        </div>
+
+        <!-- Note Card -->
+        <div class="card glass">
+          <div class="card-header">
+            <h3>🔒 My Private Note</h3>
+          </div>
+          <div class="card-body">
+            <textarea id="note-input" placeholder="Type a new secret note here..."></textarea>
+            <div class="action-row">
+              <button id="save-btn" class="btn secondary-btn">
+                <span class="btn-text">Save to Vault</span>
+              </button>
+              <div id="status-msg" class="status-indicator"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: The Vault -->
+    <div class="right-col">
+      <div class="card glass vault-card">
+        <div class="card-header vault-header">
+          <h3>🗄️ Secure Vault</h3>
+          <span id="vault-count" class="badge">0</span>
+        </div>
+        <div class="card-body">
+          <div id="vault-list" class="vault-list">
+            <!-- Dynamically populated notes -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
